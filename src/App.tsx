@@ -29,7 +29,7 @@ function App() {
         <Hero />
         <About />
         <Experience />
-        <Projects />
+
         <Skills />
         <Services />
         <Contact />
