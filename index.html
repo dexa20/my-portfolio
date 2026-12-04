@@ -1,0 +1,122 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <!-- Website branding -->
+
+    <title>
+      Dinira Pathirana | Software Engineering, AI & Automation
+    </title>
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg"
+    />
+
+    <!-- Search engine metadata -->
+
+    <meta
+      name="description"
+      content="Explore the portfolio of Dinira Pathirana, a software engineering graduate based in London with interests in artificial intelligence, business automation and digital transformation."
+    />
+
+    <meta
+      name="author"
+      content="Dinira Pathirana"
+    />
+
+    <meta
+      name="robots"
+      content="index, follow"
+    />
+
+    <!-- Browser appearance -->
+
+    <meta
+      name="theme-color"
+      content="#09090b"
+    />
+
+    <!-- Open Graph metadata -->
+
+    <meta
+      property="og:type"
+      content="website"
+    />
+
+    <meta
+      property="og:title"
+      content="Dinira Pathirana | Personal Portfolio"
+    />
+
+    <meta
+      property="og:description"
+      content="Software engineering, artificial intelligence, business automation and practical digital solutions."
+    />
+
+    <meta
+      property="og:site_name"
+      content="Dinira Pathirana"
+    />
+
+    <meta
+      property="og:locale"
+      content="en_GB"
+    />
+
+    <!-- Prevent incorrect theme flashing -->
+
+    <script>
+      try {
+        const savedTheme =
+          localStorage.getItem('portfolio-theme');
+
+        const theme =
+          savedTheme === 'light' || savedTheme === 'dark'
+            ? savedTheme
+            : window.matchMedia(
+                '(prefers-color-scheme: dark)'
+              ).matches
+              ? 'dark'
+              : 'light';
+
+        document.documentElement.dataset.theme = theme;
+
+        document
+          .querySelector('meta[name="theme-color"]')
+          .setAttribute(
+            'content',
+            theme === 'dark' ? '#09090b' : '#fafafa'
+          );
+
+      } catch {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    </script>
+
+  </head>
+
+  <body>
+
+    <noscript>
+      Please enable JavaScript to view this portfolio.
+    </noscript>
+
+    <div id="root"></div>
+
+    <script
+      type="module"
+      src="/src/main.tsx"
+    ></script>
+
+  </body>
+</html>
